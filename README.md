@@ -2,65 +2,140 @@
 
 <div align="center">
 
-# 📡 Amatör Telsiz Rehberi | Amateur Radio Guide
+# 📡 Amatör Telsiz Rehberi (A-Z Amatör Telsizcilik)
 **Türkiye'nin En Kapsamlı, Profesyonel ve Açık Kaynaklı Amatör Telsiz Ansiklopedisi**
-*The most comprehensive, professional and open-source Amateur Radio encyclopedia of Turkey*
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](.github/CONTRIBUTING.md)
-[![Radio Standards](https://img.shields.io/badge/Radio-IARU_Region_1-orange.svg)](docs/frekanslar/band-plani.md)
-[![Status](https://img.shields.io/badge/Status-Active_Development-green.svg)](https://github.com/arch-yunus/Amator-Telsiz-Rehberi)
+[![Lisans: MIT](https://img.shields.io/badge/Lisans-MIT-yellow.svg)](LICENSE)
+[![Katkı Bekleniyor](https://img.shields.io/badge/PR'lar-Bekleniyor-blue.svg)](.github/CONTRIBUTING.md)
+[![Radyo Standartları](https://img.shields.io/badge/Radyo-IARU_Region_1-orange.svg)](docs/frekanslar/band-plani.md)
+[![Durum](https://img.shields.io/badge/Durum-Aktif_Geli%C5%F1me-green.svg)](https://github.com/arch-yunus/Amator-Telsiz-Rehberi)
 
-[📘 Rehber / Guide](#-rehber--guide) • [🚀 Hazırlık / Prep](#-hazırlık--prep) • [📻 Teknik / Technical](#-teknik--technical) • [🤝 Katkı / Contribute](#-katkı--contribute)
+[📘 Nedir?](#1-amatör-telsizcilik-nedir) • [🚀 Hazırlık](#2-lisans-süreci-ve-sınav-hazırlığı-kegm) • [📻 Teknik](#3-temel-rf-ve-elektronik-kavramları) • [🤝 Katkı](#7-katkıda-bulunma)
 
 </div>
 
 ---
 
-## 🌟 Nedir? / What is it?
-
-**TR:** Bu depo, amatör telsizciliğe (HAM Radio) yeni başlayanlar ve deneyimli operatörler için merkezi bir bilgi kaynağıdır. Kıyı Emniyeti sınavları, yasal mevzuat, anten tasarımları ve güncel Türkiye röle listeleri gibi hayati bilgileri bir araya getirir.
-
-**EN:** This repository is a central knowledge base for both beginners and experienced Amateur Radio (HAM Radio) operators. it consolidates vital information such as KEGM exams, legal regulations, antenna designs, and up-to-date Turkish repeater lists.
+ Bu depo, amatör telsizcilik dünyasına yeni adım atacak meraklılar için uçtan uca bir yol haritası sunmak amacıyla oluşturulmuştur. Lisans alma sürecinden sistem mimarisine, anten tasarımından dijital haberleşme modlarına kadar tüm temel bilgileri burada bulabilirsiniz.
 
 ---
 
-## 📘 Rehber / Guide
+## 📑 İçindekiler
+* [1. Amatör Telsizcilik Nedir?](#1-amatör-telsizcilik-nedir)
+* [2. Lisans Süreci ve Sınav Hazırlığı (KEGM)](#2-lisans-süreci-ve-sınav-hazırlığı-kegm)
+* [3. Temel RF ve Elektronik Kavramları](#3-temel-rf-ve-elektronik-kavramları)
+* [4. Donanım ve Sistem Seçimi](#4-donanım-ve-sistem-seçimi)
+* [5. Operatörlük Etiği ve Q Kodları](#5-operatörlük-etiği-ve-q-kodları)
+* [6. Dijital Modlar ve Yazılım Tabanlı Radyo (SDR)](#6-dijital-modlar-ve-yazılım-tabanlı-radyo-sdr)
+* [7. Katkıda Bulunma](#7-katkıda-bulunma)
 
-| Bölüm / Section | Açıklama / Description | Bağlantı / Link |
+---
+
+## 1. Amatör Telsizcilik Nedir?
+Amatör telsizcilik (HAM Radio), sadece cihaz üzerinden konuşmak değildir; elektromanyetik spektrumu anlamak, kendi haberleşme sistemini (anten, devre, yazılım) kurmak ve acil durumlarda (deprem vb.) kesintisiz iletişim sağlamaktır. 
+
+*   **Teknik Disiplin:** Haberleşme teorisini ve elektroniği deneme-yanılma yoluyla öğrenmektir.
+*   **Sivil Görev:** Felaket anlarında telefon ve internet şebekeleri çöktüğünde toplumsal iletişimin can damarıdır.
+*   **Küresel Sosyalleşme:** Sinyallerinizle dünyanın öbür ucundaki bir amatörle (DX) teknik bilgi alışverişinde bulunmaktır.
+
+---
+
+## 2. Lisans Süreci ve Sınav Hazırlığı (KEGM)
+Türkiye'de yasal olarak telsiz mandalına basabilmek için **Kıyı Emniyeti Genel Müdürlüğü (KEGM)** tarafından düzenlenen sınavda başarılı olmanız zorunludur.
+
+### Sınav Kategorileri (A/B/C)
+| Sınıf | Puan | Yetki Seviyesi |
 | :--- | :--- | :--- |
-| **Sınav Hazırlık** | A/B/C Sınıfı sınav başvurusu ve soru havuzları. | [İncele](docs/sinav-hazirlik/kegm-basvuru.md) |
-| **Band Planı** | IARU Bölge 1 frekans tahsisleri. | [Frekanslar](docs/frekanslar/band-plani.md) |
-| **Röle Listesi** | Türkiye genelindeki aktif röleler (VHF/UHF). | [Liste](data/roleler.json) |
-| **Anten Temelleri** | Dipol, Slim-Jim ve Yagi tasarımları. | [Teknik](docs/teknik/anten-temelleri.md) |
+| **A Sınıfı** | 75-100 | En geniş bant ve yüksek güç (kW seviyeleri) yetkisi. |
+| **B Sınıfı** | 60-74 | HF ve VHF/UHF bantlarında orta güç yetkisi. |
+| **C Sınıfı** | 40-59 | Başlangıç seviyesi: VHF/UHF kısıtlı güç (Genellikle SWL - Dinleyici odaklı). |
+
+*   **Sınav Başvurusu:** e-Devlet üzerinden KEGM modülü ile yapılır.
+*   **Müfredat:** İşletme, Teknik ve Mevzuat olmak üzere 3 ana başlıktan oluşur.
+*   **Çalışma:** Repo içindeki [Sınav Hazırlık Rehberi](docs/sinav-hazirlik/kegm-basvuru.md) dosyasını inceleyin.
 
 ---
 
-## 🚀 Hızlı Başlangıç / Quick Start
+## 3. Temel RF ve Elektronik Kavramları
+Haberleşmenin mantığını kavramak için şu temel yapı taşlarını anlamak gerekir:
 
-Amatör Telsizcilik Belgesi almak için ilk adım **Kıyı Emniyeti Genel Müdürlüğü (KEGM)** portalı üzerinden sınav başvurusu yapmaktır.
+### Frekans Bantları
+- **VHF (144-146 MHz):** Yerel haberleşme, şehir içi röleler.
+- **UHF (430-440 MHz):** Kısa menzilli, bina içi ve engellere karşı dayanıklı.
+- **HF (3-30 MHz):** Kıtalararası haberleşme (İyonosfer yansıması).
 
-1.  **Başvuru:** [e-Devlet KEGM Portalı](https://www.kiyiemniyeti.gov.tr/ehizmetler) üzerinden "Sınav Başvurusu" yapın.
-2.  **Hazırlık:** Soru havuzumuzu [buradan](docs/sinav-hazirlik/) inceleyin.
-3.  **Cihaz:** İlk telsiziniz için [Teknik Rehberimize](docs/teknik/) göz atın.
+### Temel Formüller
+- **Ohm Kanunu:** $V = I \times R$ (Voltaj = Akım x Direnç)
+- **Güç:** $P = V \times I$ (Watt = Voltaj x Akım)
+- **Anten Boyu:** $L = 142.5 / f$ (Metre = 1/2 dalga boyu dipol için sabit / Frekans)
+
+### SWR (Standing Wave Ratio)
+Anten verimliliği için kritiktir. 1.0 ile 1.5 arası mükemmeldir. 2.0 üzerindeki değerler cihazın son çıkış katına zarar verebilir.
 
 ---
 
-## 🤝 Katkıda Bulunma / Contributing
+## 4. Donanım ve Sistem Seçimi
+Bir sistem mimarı bakış açısıyla ilk istasyon kurulumunuz:
 
-Bu rehber topluluk desteği ile büyümektedir. Eksik bir röle, yanlış bir frekans veya yeni bir teknik makale eklemek isterseniz lütfen [Katkı Rehberini](.github/CONTRIBUTING.md) inceleyin.
+### Telsiz Çeşitleri
+1.  **El Telsizleri (HT):** Baofeng (Başlangıç), Yaesu (Pro), Icom (Prestij).
+2.  **Mobil/Sabit Cihazlar:** Arabada veya evde kullanılan, daha yüksek güçlü cihazlar.
+3.  **HF Telsizler:** Kıtalararası haberleşme için kullanılan üniteler.
 
-> [!TIP]
-> Yeni bir röle eklendiğinde `data/roleler.json` dosyasını güncelleyerek PR açabilirsiniz.
+### Anten ve Kablolama
+- **Dipol Antenler:** En basit ve etkili tel antenler.
+- **Yagi-Uda:** Yönlü, dar açılı ama çok uzak menzilli antenler.
+- **Kablolar:** RG-58 (Kısa mesafe), RG-213 (Düşük kayıplı, profesyonel).
 
 ---
 
-## 📜 Lisans / License
+## 5. Operatörlük Etiği ve Q Kodları
+Havada bir düzen vardır ve bu düzen "Amatörlük Ruhu" (HAM Spirit) ile korunur.
 
-Bu proje **MIT Lisansı** ile korunmaktadır. Detaylar için [LICENSE](LICENSE) dosyasına bakınız.
+*   **Çağrı İşareti (Callsign):** Türkiye için **TA** (A Sınıfı), **TB** (B Sınıfı), **TC** (Özel Günler). Örn: TA2XYZ.
+*   **Q Kodları:** 
+    *   **QSL:** Anlaşıldı / Kartımı gönderdim.
+    *   **QSO:** Haberleşme / Görüşme.
+    *   **QRZ:** Kim çağırıyor?
+    *   **QTH:** Bulunduğum yer (Konum).
+*   **Fonetik Alfabe:** A=Alpha, B=Bravo, C=Charlie... (Zor koşullarda harfleme için).
+
+---
+
+## 6. Dijital Modlar ve Yazılım Tabanlı Radyo (SDR)
+Geleneksel telsizciliğin modern yazılım dünyası ile buluştuğu nokta:
+
+- **SDR (Software Defined Radio):** Bir RTL-SDR dongle ile spektrumu bilgisayar üzerinden görselleştirip dinlemek.
+- **Dijital Ses (Digital Voice):** DMR, D-Star ve C4FM protokolleri ile kristal netliğinde uzun mesafe ses iletimi.
+- **FT8 / FT4:** Zayıf sinyal modları. Bilgisayar yardımıyla sadece sinyal-gürültü oranına odaklanarak dünyanın öbür ucuyla metinleşme.
+- **Siber Güvenlik:** RF sinyallerinin kriptolanması (amatör telsizde yasaktır ancak deneysel amaçlı teknikler mevcuttur) ve protokol analizi.
+
+---
+
+## 7. Katkıda Bulunma
+Bu rehber topluluğun katkılarıyla büyümektedir. Eğer:
+- Yeni bir anten projeniz varsa,
+- Sınav için hazırladığınız özel notlar varsa,
+- Teknik bir hatayı düzeltmek istiyorsanız;
+
+Lütfen [Katkı Rehberi](.github/CONTRIBUTING.md) belgesini inceleyin ve bir **Pull Request** gönderin.
 
 ---
 
 <div align="center">
-  <sub>Sinyaliniz güçlü, SWR'niz düşük olsun. 73!</sub>
+
+**"Amatör Telsizcilik, teknoloji ile hayal gücünün havada buluşmasıdır."**
+<sub>73's! (Amatör telsizcilik selamı ile...)</sub>
+
 </div>
+
+---
+
+### Nasıl Kullanılır? (Geliştirici Notu)
+Bu içeriği direkt olarak klonlayabilir veya kendi deponuzda şu komutlarla başlatabilirsiniz:
+
+```bash
+git clone https://github.com/arch-yunus/Amator-Telsiz-Rehberi.git
+cd Amator-Telsiz-Rehberi
+python scripts/exam_simulator.py  # Sınav simülatörünü çalıştır
+```

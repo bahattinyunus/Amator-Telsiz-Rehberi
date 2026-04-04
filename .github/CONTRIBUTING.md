@@ -1,41 +1,39 @@
-# 🤝 Katkıda Bulunma Rehberi / Contributing Guide
+# 🤝 Katkıda Bulunma Rehberi
 
-**Amatör Telsiz Rehberi**'ne katkıda bulunmak istediğiniz için teşekkürler! Sinyalimizi birlikte daha uzağa taşıyabiliriz.
-
----
-
-## 🚀 Nasıl Katkı Sağlayabilirsiniz? / How to Contribute?
-
-### 1. Röle Bilgisi Ekleme / Adding Repeater Info
-Eğer bölgenizde yeni bir röle (VHF/UHF) açıldıysa veya mevcut bir bilgi yanlışsa:
-- `data/roleler.json` dosyasını açın.
-- Yeni röle bilgilerini (Frekans, Ton, Konum vb.) JSON formatına uygun ekleyin.
-- Pull Request (PR) gönderin.
-
-### 2. Teknik Makale Yazma / Writing Technical Articles
-Yeni bir anten tasarımı veya SDR ipucu eklemek isterseniz:
-- `docs/teknik/` altında yeni bir `.md` dosyası oluşturun.
-- İçeriği hem Türkçe hem de İngilizce (mümkünse) hazırlayın.
-
-### 3. Soru Bankası Güncelleme / Updating Question Bank
-KEGM sınav sorularında değişiklik olduğunda:
-- `docs/sinav-hazirlik/` altındaki ilgili dokümanları güncelleyin.
+**Amatör Telsiz Rehberi** projesine katkıda bulunmak istediğiniz için teşekkürler! Bilgi paylaştıkça çoğalır ve sinyalimiz birlikte daha uzağa ulaşır.
 
 ---
 
-## 🛠️ Süreç / The Process
+## 🚀 Nasıl Katkı Sağlayabilirsiniz?
 
-1.  **Fork:** Projeyi kendi hesabınıza forklayın.
-2.  **Branch:** Yeni bir branch oluşturun (ör: `feature/yeni-role-ankara`).
-3.  **Commit:** Değişikliklerinizi açık ve anlaşılır şekilde commit'leyin.
-4.  **PR:** `main` branch'ine bir Pull Request açın.
+### 1. Yeni Bilgi ve Doküman Ekleme
+Eğer yeni bir anten tasarımı, bir dijital mod rehberi veya sınav çalışma notunuz varsa:
+- `docs/` altındaki ilgili klasöre yeni bir `.md` dosyası ekleyin.
+- İçeriğin teknik olarak doğru ve anlaşılır olduğundan emin olun.
+
+### 2. Röle Bilgisi Güncelleme
+Bölgenizde yeni bir röle (VHF/UHF) açıldıysa veya mevcut bir bilgi (ton, frekans vb.) yanlışsa:
+- `data/roleler.json` dosyasını güncelleyin.
+- Değişikliği açıklayan bir Pull Request (PR) gönderin.
+
+### 3. Hata Düzeltme ve İyileştirme
+Yazım hatalarını düzeltmek, mevcut rehberleri daha okunabilir hale getirmek veya kodlardaki hataları gidermek için her zaman katkıda bulunabilirsiniz.
 
 ---
 
-## 📜 Kurallar / Rules
+## 🛠️ Katkı Süreci
 
-- Bilgilerin doğruluğunu teyit edin.
-- Topluluk standartlarına (Code of Conduct) uygun davranın.
-- Telif hakkı içeren materyalleri (KEGM'nin resmi materyalleri hariç) izinsiz paylaşmayın.
+1.  **Fork:** Projeyi kendi GitHub hesabınıza çatallayın (Fork).
+2.  **Branch:** Yeni bir branch (dal) oluşturun (Örn: `ozellik/yeni-anten-rehberi`).
+3.  **Commit:** Değişikliklerinizi net ve açıklayıcı mesajlarla commit'leyin.
+4.  **PR:** Kendi branch'inizden ana projenin `main` branch'ine bir Pull Request (Çekme İsteği) açın.
 
-**73!**
+---
+
+## 📜 Temel Kurallar
+
+- Paylaşılan bilgilerin amatör telsizcilik etik kurallarına uygun olması gerekir.
+- Telif hakkı içeren veya yasal olmayan içeriklerin paylaşımı yasaktır.
+- Tüm katılımcıların **Topluluk Davranış Kuralları**'na uyması beklenir.
+
+**73! Sinyaliniz açık olsun.**
