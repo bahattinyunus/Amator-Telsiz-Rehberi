@@ -30,22 +30,19 @@
 ---
 
 ## 📑 İçindekiler
-* [1. Amatör Telsizcilik Nedir?](#1-amatör-telsizcilik-nedir)
-* [2. Türkiye Amatör Telsiz Tarihçesi (Zaman Çizelgesi)](#2-türkiye-amatör-telsiz-tarihçesi)
-* [3. Lisans Süreci ve Sınav Hazırlığı (KEGM)](#3-lisans-süreci-ve-sınav-hazırlığı-kegm)
-* [4. İyonosfer ve Sinyal Yayılım Fiziği (Gök Dalgası Teoremi)](#4-iyonosfer-ve-sinyal-yayılım-fiziği)
-* [5. Anten Mühendisliği ve Polerizasyon Teorisi](#5-anten-mühendisliği-ve-polerizasyon-teorisi)
-* [6. İstasyon Kurulum Mimarisi (Giriş'ten Pro'ya)](#6-istasyon-kurulum-mimarisi)
 * [7. Sayısal (Digital) Modlar ve BM Ağ Yapısı](#7-sayısal-digital-modlar-ve-bm-ağ-yapısı)
 * [8. Yazılım Tabanlı Radyo (SDR) Teknolojileri](#8-yazılım-tabanlı-radyo-sdr-teknolojileri)
 * [9. Kendin Yap (DIY) Anten Laboratuvarı](#9-kendin-yap-diy-anten-laboratuvarı)
-* [10. Mors Alfabesi (CW) ve İşitsel Eğitim](#10-mors-alfabesi-cw-ve-işitsel-eğitim)
-* [11. Telsiz Programlama (CHIRP) Rehberi](#11-telsiz-programlama-chirp-rehberi)
-* [12. Operatörlük Etiği, Q Kodları ve Alfabe](#12-operatörlük-etiği-q-kodları-ve-alfabe)
-* [13. Telsizcilik Terimleri Sözlüğü (Genişletilmiş)](#13-telsizcilik-terimleri-sözlüğü)
-* [14. Güvenlik, Topraklama ve İnsan Sağlığı](#14-güvenlik-topraklama-ve-insan-sağlığı)
-* [15. Arıza Giderme ve Teknik Çözümler](#15-arıza-giderme-ve-teknik-çözümler)
-* [16. Proje Yol Haritası (Roadmap)](#16-proje-yol-haritası-roadmap)
+* [10. İleri RF Bileşenleri: Toroidler ve Balunlar](#10-ileri-rf-bileşenleri-toroidler-ve-balunlar)
+* [11. Uzay Havası (Space Weather) ve Güneş Döngüsü 25](#11-uzay-havası-space-weather-ve-güneş-döngüsü-25)
+* [12. Mors Alfabesi (CW) ve İşitsel Eğitim](#12-mors-alfabesi-cw-ve-işitsel-eğitim)
+* [13. Telsiz Programlama (CHIRP) Rehberi](#13-telsiz-programlama-chirp-rehberi)
+* [14. Afet Haberleşmesi Kültürü ve 1999 Depremi](#14-afet-haberleşmesi-kültürü-ve-1999-depremi)
+* [15. Operatörlük Etiği, Q Kodları ve Alfabe](#15-operatörlük-etiği-q-kodları-ve-alfabe)
+* [16. Telsizcilik Terimleri Sözlüğü (Genişletilmiş)](#16-telsizcilik-terimleri-sözlüğü)
+* [17. Güvenlik, Topraklama ve İnsan Sağlığı](#17-güvenlik-topraklama-ve-insan-sağlığı)
+* [18. Arıza Giderme ve Teknik Çözümler](#18-arıza-giderme-ve-teknik-çözümler)
+* [19. Proje Yol Haritası (Roadmap)](#19-proje-yol-haritası-roadmap)
 
 ---
 
@@ -164,7 +161,29 @@ Kendi anteninizi inşa edin ve yüksek verimlilikte görüşmeler yapın.
 
 ---
 
-## 10. Mors Alfabesi (CW) ve İşitsel Eğitim
+## 10. İleri RF Bileşenleri: Toroidler ve Balunlar
+Anten sistemlerinin kalbi: Empedans Uydurma.
+
+| Renk | Materyal Tipi | Önerilen Frekans |
+| :--- | :--- | :--- |
+| **Kırmızı** | Mix 2 (Demir Tozu) | 0.5 - 30 MHz (Tüm HF) |
+| **Sarı** | Mix 6 (Demir Tozu) | 2 - 50 MHz (Üst HF) |
+| **Siyah/Gri** | FT-43 (Ferrit) | 1 - 50 MHz (Balunlar için) |
+
+- **Mühendislik Rehberi:** Hangi toroid ne işe yarar? ([Detaylar için tıklayın](docs/teknik/toroid-ve-balun-rehberi.md))
+- **Hesaplayıcı:** Gereken sarım sayısını matematiksel olarak bulun. (`scripts/toroid_hesaplayici.py`)
+
+---
+
+## 11. Uzay Havası (Space Weather) ve Güneş Döngüsü 25
+Güneş patlamaları ve iyonize katmanların DX haberleşmesine etkisi.
+
+- **Döngü 25:** 2024-2025 "Solar Maximum" döneminde DX stratejileri. ([Detaylar için tıklayın](docs/teknik/gunes-dongusu-analizi.md))
+- **Endeksler (SFI/SSN/K):** Frekansın "açık" olup olmadığını nasıl anlarız?
+
+---
+
+## 12. Mors Alfabesi (CW) ve İşitsel Eğitim
 Mors alfabesi, amatör telsizciliğin "müzikal" dili ve her koşulda çalışan en güvenilir modudur.
 
 - **Ritim Odaklı Öğrenme:** Nokta-çizgi tablosuna bakmak yerine "ritmi" dinleyerek öğrenin. ([Detaylar için tıklayın](docs/teknik/mors-alfabesi.md))
@@ -172,7 +191,7 @@ Mors alfabesi, amatör telsizciliğin "müzikal" dili ve her koşulda çalışan
 
 ---
 
-## 9. Telsiz Programlama (CHIRP) Rehberi
+## 13. Telsiz Programlama (CHIRP) Rehberi
 Baofeng ve benzeri cihazları manuel olarak değil, bilgisayarla saniyeler içinde programlayın.
 
 - **CHIRP Yazılımı:** Tüm telsizlerinizi tek bir liste üzerinden yönetin. ([Detaylar için tıklayın](docs/teknik/telsiz-programlama.md))
@@ -180,7 +199,15 @@ Baofeng ve benzeri cihazları manuel olarak değil, bilgisayarla saniyeler için
 
 ---
 
-## 10. Operatörlük Etiği, Q Kodları ve Alfabe
+## 14. Afet Haberleşmesi Kültürü ve 1999 Depremi
+Türkiye'de amatör telsizciliğin hayat kurtardığı o gece.
+
+- **1999 Marmara Depremi:** TRAC'ın afet haberleşmesindeki kritik rolü ve tarihsel kronoloji. ([Detaylar için tıklayın](docs/tarihce/afet-mudahale-tarihi.md))
+- **Afet Yönetimi:** Kriz anında istasyon kurulumu ve yardım ağı koordinasyonu.
+
+---
+
+## 15. Operatörlük Etiği, Q Kodları ve Alfabe
 Profesyonel operatörlük, kısa ve öz konuşmayı gerektirir.
 
 | Kısaltma | Açılımı / Anlamı |
@@ -243,7 +270,7 @@ Bu akademik ve teknik rehber topluluğun katkılarıyla yaşamaktadır. Lütfen 
 git clone https://github.com/arch-yunus/Amator-Telsiz-Rehberi.git
 cd Amator-Telsiz-Rehberi
 python scripts/exam_simulator.py      # Sınav simülatörünü çalıştır
+python scripts/toroid_hesaplayici.py  # Toroid sarım sayısını hesapla (Yeni!)
 python scripts/grid_hesaplayici.py    # Konumunuzu Grid locator'a dönüştür
-python scripts/mors_egitici.py        # Mors ritimlerini öğren (Yeni!)
-python scripts/q_kod_egitici.py       # Q kodlarını ve fonetik alfabeyi öğren
+python scripts/mors_egitici.py        # Mors ritimlerini öğren
 ```
