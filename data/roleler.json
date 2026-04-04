@@ -1,0 +1,54 @@
+{
+  "roleler": [
+    {
+      "id": "R0",
+      "kanal": "R0",
+      "cikis_frekansi": 145.600,
+      "giris_frekansi": 145.000,
+      "ton": 88.5,
+      "konum": "Ankara - Elvankent",
+      "operator": "TRAC Ankara",
+      "durum": "Aktif"
+    },
+    {
+      "id": "R1",
+      "kanal": "R1",
+      "cikis_frekansi": 145.625,
+      "giris_frekansi": 145.025,
+      "ton": 88.5,
+      "konum": "İstanbul - Çamlıca",
+      "operator": "TRAC İstanbul",
+      "durum": "Aktif"
+    },
+    {
+      "id": "R2",
+      "kanal": "R2",
+      "cikis_frekansi": 145.650,
+      "giris_frekansi": 145.050,
+      "ton": 88.5,
+      "konum": "İzmir - Yamanlar",
+      "operator": "TRAC İzmir",
+      "durum": "Aktif"
+    },
+    {
+      "id": "R3",
+      "kanal": "R3",
+      "cikis_frekansi": 145.675,
+      "giris_frekansi": 145.075,
+      "ton": 88.5,
+      "konum": "Antalya - Tünektepe",
+      "operator": "TRAC Antalya",
+      "durum": "Aktif"
+    },
+    {
+      "id": "U72",
+      "kanal": "U72",
+      "cikis_frekansi": 439.200,
+      "giris_frekansi": 431.600,
+      "ton": 88.5,
+      "konum": "Ankara - Dikmen",
+      "operator": "TRAC Ankara (UHF)",
+      "durum": "Aktif"
+    }
+  ]
+}
