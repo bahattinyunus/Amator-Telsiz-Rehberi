@@ -1,54 +1,59 @@
 {
   "roleler": [
     {
-      "id": "R0",
+      "id": "R0_ANKARA",
       "kanal": "R0",
+      "bolge": "Ankara",
       "cikis_frekansi": 145.600,
       "giris_frekansi": 145.000,
       "ton": 88.5,
-      "konum": "Ankara - Elvankent",
+      "konum": "Dikmen Vadisi",
       "operator": "TRAC Ankara",
-      "durum": "Aktif"
+      "notlar": "Şehir merkezinde en yaygın kullanılan röle."
     },
     {
-      "id": "R1",
+      "id": "R1_ISTANBUL",
       "kanal": "R1",
+      "bolge": "İstanbul",
       "cikis_frekansi": 145.625,
       "giris_frekansi": 145.025,
       "ton": 88.5,
-      "konum": "İstanbul - Çamlıca",
+      "konum": "Çamlıca Tepesi",
       "operator": "TRAC İstanbul",
-      "durum": "Aktif"
+      "notlar": "Anadolu ve Avrupa yakası ortak erişim."
     },
     {
-      "id": "R2",
+      "id": "R2_IZMIR",
       "kanal": "R2",
+      "bolge": "İzmir",
       "cikis_frekansi": 145.650,
       "giris_frekansi": 145.050,
       "ton": 88.5,
-      "konum": "İzmir - Yamanlar",
+      "konum": "Yamanlar Dağı",
       "operator": "TRAC İzmir",
-      "durum": "Aktif"
+      "notlar": "Ege denizi kıyısı ve şehir merkezi erişim."
     },
     {
-      "id": "R3",
-      "kanal": "R3",
-      "cikis_frekansi": 145.675,
-      "giris_frekansi": 145.075,
-      "ton": 88.5,
-      "konum": "Antalya - Tünektepe",
-      "operator": "TRAC Antalya",
-      "durum": "Aktif"
-    },
-    {
-      "id": "U72",
+      "id": "U72_ANKARA",
       "kanal": "U72",
+      "bolge": "Ankara",
       "cikis_frekansi": 439.200,
       "giris_frekansi": 431.600,
       "ton": 88.5,
-      "konum": "Ankara - Dikmen",
-      "operator": "TRAC Ankara (UHF)",
-      "durum": "Aktif"
+      "konum": "Hüseyin Gazi Tepesi",
+      "operator": "TRAC Ankara UHF",
+      "notlar": "Geniş kapsamlı UHF röle."
+    },
+    {
+      "id": "DMR_ISTANBUL",
+      "kanal": "DMR",
+      "bolge": "İstanbul",
+      "cikis_frekansi": 439.150,
+      "giris_frekansi": 431.550,
+      "ton": "DMR ID: 286",
+      "konum": "Sarıyer",
+      "operator": "Digital Radio Group",
+      "notlar": "BrandMeister DMR Şebekesi."
     }
   ]
 }

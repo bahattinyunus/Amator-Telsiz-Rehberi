@@ -27,7 +27,8 @@
 * [4. Donanım ve Sistem Seçimi](#4-donanım-ve-sistem-seçimi)
 * [5. Operatörlük Etiği ve Q Kodları](#5-operatörlük-etiği-ve-q-kodları)
 * [6. Dijital Modlar ve Yazılım Tabanlı Radyo (SDR)](#6-dijital-modlar-ve-yazılım-tabanlı-radyo-sdr)
-* [7. Katkıda Bulunma](#7-katkıda-bulunma)
+* [7. İleri Seviye: Afet ve Uydu Haberleşmesi](#7-ileri-seviye-afet-ve-uydu-haberleşmesi)
+* [8. Katkıda Bulunma](#8-katkıda-bulunma)
 
 ---
 
@@ -112,7 +113,16 @@ Geleneksel telsizciliğin modern yazılım dünyası ile buluştuğu nokta:
 
 ---
 
-## 7. Katkıda Bulunma
+## 7. İleri Seviye: Afet ve Uydu Haberleşmesi
+Amatör telsizcilik sadece bir hobi değil, aynı zamanda hayati bir yetenektir.
+
+- **Afet Haberleşmesi:** Şebeke çöktüğünde "Go-Kit" çantanızla sahaya inip iletişimi nasıl koordine edeceğinizi öğrenin. ([Detaylar için tıklayın](docs/teknik/afet-haberlesmesi.md))
+- **Uydu Takibi:** Elinizdeki basit bir el telsizi ve Yagi antenle ISS (Uluslararası Uzay İstasyonu) üzerinden dünyanın öbür ucuyla görüşün. ([Detaylar için tıklayın](docs/teknik/uydu-haberlesmesi.md))
+- **QRP Çalışma:** Çok düşük güçlerle (5W altı) verimli haberleşme teknikleri.
+
+---
+
+## 8. Katkıda Bulunma
 Bu rehber topluluğun katkılarıyla büyümektedir. Eğer:
 - Yeni bir anten projeniz varsa,
 - Sınav için hazırladığınız özel notlar varsa,
@@ -138,4 +148,5 @@ Bu içeriği direkt olarak klonlayabilir veya kendi deponuzda şu komutlarla ba�
 git clone https://github.com/arch-yunus/Amator-Telsiz-Rehberi.git
 cd Amator-Telsiz-Rehberi
 python scripts/exam_simulator.py  # Sınav simülatörünü çalıştır
+python scripts/q_kod_egitici.py   # Q kodlarını ve fonetik alfabeyi öğren
 ```
