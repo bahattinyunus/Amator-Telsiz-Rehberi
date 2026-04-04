@@ -12,6 +12,10 @@
 
 [📘 Nedir?](#1-amatör-telsizcilik-nedir) • [📜 Tarihçe](#2-türkiye-amatör-telsiz-tarihçesi) • [🚀 Hazırlık](#3-lisans-süreci-ve-sınav-hazırlığı-kegm) • [📻 İleri Teknik](#4-iyonosfer-ve-sinyal-yayılım-fiziği) • [⚠️ Güvenlik](#11-güvenlik-topraklama-ve-insan-sağlığı) • [🗺️ Yol Haritası](#13-proje-yol-haritası-roadmap)
 
+<div align="right">
+  🌍 <b><a href="README_EN.md">English Version Available</a></b>
+</div>
+
 </div>
 
 ---
@@ -33,13 +37,15 @@
 * [5. Anten Mühendisliği ve Polerizasyon Teorisi](#5-anten-mühendisliği-ve-polerizasyon-teorisi)
 * [6. İstasyon Kurulum Mimarisi (Giriş'ten Pro'ya)](#6-istasyon-kurulum-mimarisi)
 * [7. Sayısal (Digital) Modlar ve BM Ağ Yapısı](#7-sayısal-digital-modlar-ve-bm-ağ-yapısı)
-* [8. Mors Alfabesi (CW) ve İşitsel Eğitim](#8-mors-alfabesi-cw-ve-işitsel-eğitim)
-* [9. Telsiz Programlama (CHIRP) Rehberi](#9-telsiz-programlama-chirp-rehberi)
-* [10. Operatörlük Etiği, Q Kodları ve Alfabe](#10-operatörlük-etiği-q-kodları-ve-alfabe)
-* [11. Telsizcilik Terimleri Sözlüğü (Genişletilmiş)](#11-telsizcilik-terimleri-sözlüğü)
-* [11. Güvenlik, Topraklama ve İnsan Sağlığı](#11-güvenlik-topraklama-ve-insan-sağlığı)
-* [12. Arıza Giderme ve Teknik Çözümler](#12-arıza-giderme-ve-teknik-çözümler)
-* [13. Proje Yol Haritası (Roadmap)](#13-proje-yol-haritası-roadmap)
+* [8. Yazılım Tabanlı Radyo (SDR) Teknolojileri](#8-yazılım-tabanlı-radyo-sdr-teknolojileri)
+* [9. Kendin Yap (DIY) Anten Laboratuvarı](#9-kendin-yap-diy-anten-laboratuvarı)
+* [10. Mors Alfabesi (CW) ve İşitsel Eğitim](#10-mors-alfabesi-cw-ve-işitsel-eğitim)
+* [11. Telsiz Programlama (CHIRP) Rehberi](#11-telsiz-programlama-chirp-rehberi)
+* [12. Operatörlük Etiği, Q Kodları ve Alfabe](#12-operatörlük-etiği-q-kodları-ve-alfabe)
+* [13. Telsizcilik Terimleri Sözlüğü (Genişletilmiş)](#13-telsizcilik-terimleri-sözlüğü)
+* [14. Güvenlik, Topraklama ve İnsan Sağlığı](#14-güvenlik-topraklama-ve-insan-sağlığı)
+* [15. Arıza Giderme ve Teknik Çözümler](#15-arıza-giderme-ve-teknik-çözümler)
+* [16. Proje Yol Haritası (Roadmap)](#16-proje-yol-haritası-roadmap)
 
 ---
 
@@ -131,7 +137,24 @@ Telsizinizin çıkış empedansı 50 Ohm iken, anteniniz 300-600 Ohm olabilir.
 
 ---
 
-## 8. Mors Alfabesi (CW) ve İşitsel Eğitim
+## 8. Yazılım Tabanlı Radyo (SDR) Teknolojileri
+Geleneksel donanımların yazılımla buluştuğu nokta: Spektrum Analizi.
+
+- **RTL-SDR Kurulumu:** Windows ve Linux üzerinde SDRSharp/GQRX yapılandırması. ([Detaylar için tıklayın](docs/teknik/sdr-rehberi.md))
+- **ADS-B ve Uydu:** Hava durumu ve uçak takibi için teknik yönergeler.
+
+---
+
+## 9. Kendin Yap (DIY) Anten Laboratuvarı
+Kendi anteninizi inşa edin ve yüksek verimlilikte görüşmeler yapın.
+
+- **Slim-Jim (VHF/UHF):** Düşük açılı mükemmel bir yerel anten tasarımı. ([Detaylar için tıklayın](docs/teknik/diy-anten-laboratuvari.md))
+- **Tape Measure Yagi:** Uydu avcılığı için şerit metreden katlanabilir anten yapımı.
+- **Dijital Arayüz:** Bilgisayarınızı telsize izole bir şekilde bağlayın. ([Detaylar için tıklayın](docs/teknik/dijital-arayuz-yapimi.md))
+
+---
+
+## 10. Mors Alfabesi (CW) ve İşitsel Eğitim
 Mors alfabesi, amatör telsizciliğin "müzikal" dili ve her koşulda çalışan en güvenilir modudur.
 
 - **Ritim Odaklı Öğrenme:** Nokta-çizgi tablosuna bakmak yerine "ritmi" dinleyerek öğrenin. ([Detaylar için tıklayın](docs/teknik/mors-alfabesi.md))
@@ -210,7 +233,7 @@ Bu akademik ve teknik rehber topluluğun katkılarıyla yaşamaktadır. Lütfen 
 git clone https://github.com/arch-yunus/Amator-Telsiz-Rehberi.git
 cd Amator-Telsiz-Rehberi
 python scripts/exam_simulator.py      # Sınav simülatörünü çalıştır
+python scripts/grid_hesaplayici.py    # Konumunuzu Grid locator'a dönüştür
 python scripts/mors_egitici.py        # Mors ritimlerini öğren (Yeni!)
 python scripts/q_kod_egitici.py       # Q kodlarını ve fonetik alfabeyi öğren
-python scripts/rst_rapor_uretici.py   # Sinyal raporu vermeyi pratik et
 ```
