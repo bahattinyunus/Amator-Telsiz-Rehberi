@@ -70,7 +70,17 @@ Türkiye'de bu hobi, yasal engellerden bugünlere büyük mücadelelerle gelmiş
 ---
 
 ## 3. Lisans Süreci ve Sınav Hazırlığı (KEGM)
-Amatörlükte lisans, size spektrumu kullanma yetkisi veren bir "anahtar"dır.
+Türkiye'de amatör telsizcilik belgesi Kıyı Emniyeti Genel Müdürlüğü (KEGM) tarafından e-Devlet üzerinden verilir.
+
+### 📅 2026 Tahmini Ücretler
+| İşlem | Sivil | Öğrenci/Engelli |
+| :--- | :---: | :---: |
+| **Sınav Ücreti** | 1.022 TL | 510 TL |
+| **Belge Ücreti** | 1.276 TL | 638 TL |
+
+- **Nasıl Başvurulur?** e-Devlet üzerinden MEB veya KEGM sistem seçimi ile.
+- **Sınav Barajları:** A Sınıfı (75+), B Sınıfı (60-74), C Sınıfı (40-59).
+- **Detaylı Rehber:** Tüm süreci (Ödeme, Şifre, Çağrı İşareti) adım adım öğrenmek için **[Lisans Alma Master Rehberi'ni](docs/sinav-hazirlik/lisans-alma-rehberi.md)** inceleyin.
 
 ### Sınıf Farkları ve Maksimum Güçler
 - **A Sınıfı:** Tüm HF/VHF/UHF bantları. Maksimum 400W (bazı durumlarda kW) çıkış gücü. Teknik ve mevzuatta derin uzmanlık gerektirir.
