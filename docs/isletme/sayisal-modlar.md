@@ -23,15 +23,28 @@ DMR, amatör telsizcilikte en yaygın dijital protokoldür. Bir frekansta **iki 
 
 ---
 
-## 💻 3. EchoLink ve RoIP (Radio over IP)
+## 🖼️ 3. SSTV (Slow Scan TV): Radyo ile Görüntü Gönderimi
 
-İnternet üzerinden telsiz sistemlerine erişmenizi sağlayan bir sistemdir.
-- **EchoLink:** Bilgisayar veya akıllı telefona kurulan bir uygulama ile dünyanın herhangi bir yerindeki amatör telsiz rölesine bağlanıp mandal basmanıza (PTT) olanak sağlar. 
-- **Zello / Teamspeak:** Bazen amatör ağlarla gate (köprü) yapılarak kullanılır ancak resmi amatör telsizcilik kural ve lisanslarına tabidir.
+SSTV, bilgisayarınızdaki bir görüntünün radyo frekansları üzerinden ses olarak (melodik bir cızırtı şeklinde) gönderilip başka bir amatör tarafından çözülmesidir.
+
+- **MMSSTV:** Windows için en popüler ücretsiz yazılım.
+- **Robot36:** Android cihazlarla el telsizi hoparlöründen dinleyerek resim çözmek için ideal uygulama.
+- **Kullanım:** Telsizinizin hoparlörünü bilgisayarın mikrofonuna, mikrofonu ise hoparlörüne (veya kabloyla) bağlayın ve "Auto" modunda dinleyin.
+- **Frekans:** Türkiye ve Region 1'de 144.500 MHz (VHF) ve 433.400 MHz (UHF) civarında SSTV trafikleri görülebilir.
 
 ---
 
-## 📡 4. Sayısal Konum Bildirimi (APRS)
+## 💻 4. FT8/FT4: Zayıf Sinyal Modları
+
+Bilgisayarın işlem gücüyle, insan kulağının duyamadığı çok zayıf sinyalleri (-24 dB seviyelerine kadar) çözebilen modlardır.
+
+- **WSJT-X:** Bu modların ana yazılımıdır.
+- **Zaman Senkronizasyonu:** FT8'de bilgisayar saatinin 1 saniyeden daha az hata payıyla senkronize olması şarttır (**Meinberg NTP** veya **Dimension 4** önerilir).
+- **Haberleşme:** Suna sadece "Çağrı İşareti", "Rapor" ve "Grid Square (Konum)" bilgileri otomatik olarak değiş-tokuş edilir.
+
+---
+
+## 📡 5. Sayısal Konum Bildirimi (APRS)
 
 **APRS (Automatic Packet Reporting System)**, telsizinizden GPS konumunuzun, hava durumu verilerinizin veya kısa mesajlarınızın havadan paket veri şeklinde gönderilmesidir.
 - **Frekans:** Türkiye'de 144.800 MHz tüm Türkiye genelinde standart APRS kanalıdır.
