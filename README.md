@@ -27,8 +27,9 @@
 * [4. Donanım ve Sistem Seçimi](#4-donanım-ve-sistem-seçimi)
 * [5. Operatörlük Etiği ve Q Kodları](#5-operatörlük-etiği-ve-q-kodları)
 * [6. Dijital Modlar ve Yazılım Tabanlı Radyo (SDR)](#6-dijital-modlar-ve-yazılım-tabanlı-radyo-sdr)
-* [7. İleri Seviye: Afet ve Uydu Haberleşmesi](#7-ileri-seviye-afet-ve-uydu-haberleşmesi)
-* [8. Katkıda Bulunma](#8-katkıda-bulunma)
+* [7. İşletme Rehberleri: QSO ve Sayısal Dünyalar](#7-işletme-rehberleri-qso-ve-sayısal-dünyalar)
+* [8. İleri Seviye: Afet ve Uydu Haberleşmesi](#8-ileri-seviye-afet-ve-uydu-haberleşmesi)
+* [9. Katkıda Bulunma](#9-katkıda-bulunma)
 
 ---
 
@@ -113,16 +114,25 @@ Geleneksel telsizciliğin modern yazılım dünyası ile buluştuğu nokta:
 
 ---
 
-## 7. İleri Seviye: Afet ve Uydu Haberleşmesi
+## 7. İşletme Rehberleri: QSO ve Sayısal Dünyalar
+Havada nasıl konuşulur? Dijital sistemler nasıl kurulur?
+
+- **QSO Prosedürü:** İlk genel çağrınızdan (CQ) görüşmeyi sonlandırmaya kadar adım adım rehber. ([Detaylar için tıklayın](docs/isletme/qso-proseduru.md))
+- **Sayısal Modlar:** DMR, C4FM ve EchoLink dünyasına giriş yapın. ([Detaylar için tıklayın](docs/isletme/sayisal-modlar.md))
+- **Sinyal Raporu (RST):** Bir istasyona nasıl rapor vereceğinizi öğrenin.
+
+---
+
+## 8. İleri Seviye: Afet ve Uydu Haberleşmesi
 Amatör telsizcilik sadece bir hobi değil, aynı zamanda hayati bir yetenektir.
 
 - **Afet Haberleşmesi:** Şebeke çöktüğünde "Go-Kit" çantanızla sahaya inip iletişimi nasıl koordine edeceğinizi öğrenin. ([Detaylar için tıklayın](docs/teknik/afet-haberlesmesi.md))
 - **Uydu Takibi:** Elinizdeki basit bir el telsizi ve Yagi antenle ISS (Uluslararası Uzay İstasyonu) üzerinden dünyanın öbür ucuyla görüşün. ([Detaylar için tıklayın](docs/teknik/uydu-haberlesmesi.md))
-- **QRP Çalışma:** Çok düşük güçlerle (5W altı) verimli haberleşme teknikleri.
+- **Soru Bankası:** Sınava hazırlananlar için en sık çıkan soruların detaylı çözümleri. ([Detaylar için tıklayın](docs/sinav-hazirlik/soru-bankasi-detay.md))
 
 ---
 
-## 8. Katkıda Bulunma
+## 9. Katkıda Bulunma
 Bu rehber topluluğun katkılarıyla büyümektedir. Eğer:
 - Yeni bir anten projeniz varsa,
 - Sınav için hazırladığınız özel notlar varsa,
@@ -149,4 +159,5 @@ git clone https://github.com/arch-yunus/Amator-Telsiz-Rehberi.git
 cd Amator-Telsiz-Rehberi
 python scripts/exam_simulator.py  # Sınav simülatörünü çalıştır
 python scripts/q_kod_egitici.py   # Q kodlarını ve fonetik alfabeyi öğren
+python scripts/rst_rapor_uretici.py # Sinyal raporu vermeyi pratik et
 ```
