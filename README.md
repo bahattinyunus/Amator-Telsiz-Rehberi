@@ -10,9 +10,14 @@
 [![Radyo Standartları](https://img.shields.io/badge/Radyo-IARU_Region_1-orange.svg)](docs/frekanslar/band-plani.md)
 [![Durum](https://img.shields.io/badge/Durum-Aktif_Geli%C5%F1me-green.svg)](https://github.com/arch-yunus/Amator-Telsiz-Rehberi)
 
-[📘 Nedir?](#1-amatör-telsizcilik-nedir) • [📜 Tarihçe](#2-türkiye-amatör-telsiz-tarihçesi) • [🚀 Hazırlık](#3-lisans-süreci-ve-sınav-hazırlığı-kegm) • [📻 İleri Teknik](#4-iyonosfer-ve-sinyal-yayılım-fiziği) • [📡 Antenler](#5-anten-mühendisliği-ve-polerizasyon)
+[📘 Nedir?](#1-amatör-telsizcilik-nedir) • [📜 Tarihçe](#2-türkiye-amatör-telsiz-tarihçesi) • [🚀 Hazırlık](#3-lisans-süreci-ve-sınav-hazırlığı-kegm) • [📻 İleri Teknik](#4-iyonosfer-ve-sinyal-yayılım-fiziği) • [⚠️ Güvenlik](#11-güvenlik-topraklama-ve-insan-sağlığı) • [🗺️ Yol Haritası](#13-proje-yol-haritası-roadmap)
 
 </div>
+
+---
+
+> [!CAUTION]
+> **GÜVENLİK UYARISI:** Amatör telsizcilikte yüksek voltaj (AC) ve radyo frekans enerjisi (RF) ile çalışılır. Yanlış uygulamalar elektrik çarpmasına, yangına veya doku hasarına neden olabilir. Lütfen [Güvenlik ve Topraklama](#11-güvenlik-topraklama-ve-insan-sağlığı) bölümünü okumadan istasyon kurmayın.
 
 ---
 
@@ -32,7 +37,9 @@
 * [9. Telsiz Programlama (CHIRP) Rehberi](#9-telsiz-programlama-chirp-rehberi)
 * [10. Operatörlük Etiği, Q Kodları ve Alfabe](#10-operatörlük-etiği-q-kodları-ve-alfabe)
 * [11. Telsizcilik Terimleri Sözlüğü (Genişletilmiş)](#11-telsizcilik-terimleri-sözlüğü)
+* [11. Güvenlik, Topraklama ve İnsan Sağlığı](#11-güvenlik-topraklama-ve-insan-sağlığı)
 * [12. Arıza Giderme ve Teknik Çözümler](#12-arıza-giderme-ve-teknik-çözümler)
+* [13. Proje Yol Haritası (Roadmap)](#13-proje-yol-haritası-roadmap)
 
 ---
 
@@ -162,10 +169,25 @@ Profesyonel operatörlük, kısa ve öz konuşmayı gerektirir.
 
 ---
 
-## 11. Arıza Giderme ve Teknik Çözümler
+## 11. Güvenlik, Topraklama ve İnsan Sağlığı
+Sinyal gücünden önce kendi güvenliğinizi sağlayın.
+
+- **Elektriksel Güvenlik:** Cihazların şasilerinden toprağa sağlam bağlantı. ([Detaylar için tıklayın](docs/teknik/guvenlik-ve-topraklama.md))
+- **RF Maruziyeti:** Antenlerin insan yaşam alanlarından güvenli uzaklığı.
+- **Yıldırım Koruması:** Lightning Arrester ve fırtınada kablo ayırma.
+- **SWR ve Güç Kaybı:** Kablo kayıp tabloları ve verimlilik analizi. ([Detaylar için tıklayın](docs/teknik/swr-ve-kayiplar.md))
+
+---
+
+## 12. Arıza Giderme ve Teknik Çözümler
 - **Cihaz Sürekli Isınıyor:** SWR değerinizi kontrol edin. Anten geri yansıyan enerjiyi ısıya dönüştürüyor olabilir.
 - **Ses "Telsiz Gibi" Değil, Çok Boğuk:** Devrenizde EMI paraziti olabilir; kablolara ferrit nüve ekleyin.
 - **Röle Açılmıyor:** Offset ayarınızın (+ veya -) doğru olduğundan ve 88.5 gibi CTCSS tonunuzun açık olduğundan emin olun.
+
+---
+
+## 13. Proje Yol Haritası (Roadmap)
+Bu projenin gelecek hedefleri ve tamamlanan aşamaları için [ROADMAP.md](ROADMAP.md) dosyasını inceleyebilirsiniz.
 
 ---
 

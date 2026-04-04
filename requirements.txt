@@ -1,0 +1,7 @@
+# Amatör Telsiz Rehberi - Bağımlılıklar
+# Şu an için scriptler sadece standart kütüphane (random, time, sys) kullanmaktadır.
+# Gelecekteki geliştirmeler (SDR entegrasyonu, APRS API vb.) için temel bağımlılıklar:
+
+pytest>=7.0.0
+requests>=2.28.0
+numpy>=1.20.0
