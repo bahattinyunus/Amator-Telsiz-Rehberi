@@ -2,21 +2,21 @@
 
 <div align="center">
 
-# 📡 Amatör Telsiz Rehberi (A-Z Amatör Telsizcilik)
-**Türkiye'nin En Kapsamlı, Profesyonel ve Açık Kaynaklı Amatör Telsiz Ansiklopedisi**
+# 📡 Amatör Telsiz Rehberi (A-Z Ansiklopedik Arşiv)
+**Türkiye'nin En Kapsamlı, Profesyonel ve Açık Kaynaklı Amatör Telsiz Bilgi Bankası**
 
 [![Lisans: MIT](https://img.shields.io/badge/Lisans-MIT-yellow.svg)](LICENSE)
 [![Katkı Bekleniyor](https://img.shields.io/badge/PR'lar-Bekleniyor-blue.svg)](.github/CONTRIBUTING.md)
 [![Radyo Standartları](https://img.shields.io/badge/Radyo-IARU_Region_1-orange.svg)](docs/frekanslar/band-plani.md)
 [![Durum](https://img.shields.io/badge/Durum-Aktif_Geli%C5%F1me-green.svg)](https://github.com/arch-yunus/Amator-Telsiz-Rehberi)
 
-[📘 Nedir?](#1-amatör-telsizcilik-nedir) • [🚀 Hazırlık](#2-lisans-süreci-ve-sınav-hazırlığı-kegm) • [📻 Teknik](#3-temel-rf-ve-elektronik-kavramları) • [🤝 Katkı](#7-katkıda-bulunma)
+[📘 Nedir?](#1-amatör-telsizcilik-nedir) • [🚀 Hazırlık](#2-lisans-süreci-ve-sınav-hazırlığı-kegm) • [📻 Teknik](#3-temel-rf-ve-elektronik-kavramları) • [🗺️ Bölgeler](#4-türkiye-amatör-telsiz-bölgeleri) • [📖 Sözlük](#9-telsizcilik-terimleri-sözlüğü)
 
 </div>
 
 ---
 
- Bu depo, amatör telsizcilik dünyasına yeni adım atacak meraklılar için uçtan uca bir yol haritası sunmak amacıyla oluşturulmuştur. Lisans alma sürecinden sistem mimarisine, anten tasarımından dijital haberleşme modlarına kadar tüm temel bilgileri burada bulabilirsiniz.
+ Bu depo, amatör telsizcilik dünyasına yeni adım atacak meraklılardan deneyimli operatörlere kadar herkes için "İsviçre Çakısı" tadında bir başvuru kaynağıdır. Sınav sürecinden ileri RF teorisine, afet haberleşmesinden uydu takibine kadar her şeyi tek bir sayfada bulabilirsiniz.
 
 ---
 
@@ -24,121 +24,152 @@
 * [1. Amatör Telsizcilik Nedir?](#1-amatör-telsizcilik-nedir)
 * [2. Lisans Süreci ve Sınav Hazırlığı (KEGM)](#2-lisans-süreci-ve-sınav-hazırlığı-kegm)
 * [3. Temel RF ve Elektronik Kavramları](#3-temel-rf-ve-elektronik-kavramları)
-* [4. Donanım ve Sistem Seçimi](#4-donanım-ve-sistem-seçimi)
-* [5. Operatörlük Etiği ve Q Kodları](#5-operatörlük-etiği-ve-q-kodları)
-* [6. Dijital Modlar ve Yazılım Tabanlı Radyo (SDR)](#6-dijital-modlar-ve-yazılım-tabanlı-radyo-sdr)
-* [7. İşletme Rehberleri: QSO ve Sayısal Dünyalar](#7-işletme-rehberleri-qso-ve-sayısal-dünyalar)
-* [8. İleri Seviye: Afet ve Uydu Haberleşmesi](#8-ileri-seviye-afet-ve-uydu-haberleşmesi)
-* [9. Katkıda Bulunma](#9-katkıda-bulunma)
+* [4. Türkiye Amatör Telsiz Bölgeleri (TA1-TA9)](#4-türkiye-amatör-telsiz-bölgeleri)
+* [5. Donanım ve Sistem Seçimi](#5-donanım-ve-sistem-seçimi)
+* [6. Operatörlük Etiği ve Q Kodları](#6-operatörlük-etiği-ve-q-kodları)
+* [7. Uluslararası Fonetik Alfabe Tablosu](#7-uluslararası-fonetik-alfabe-tablosu)
+* [8. İşletme Rehberleri: QSO ve Sayısal Dünyalar](#8-işletme-rehberleri-qso-ve-sayısal-dünyalar)
+* [9. Telsizcilik Terimleri Sözlüğü](#9-telsizcilik-terimleri-sözlüğü)
+* [10. İleri Seviye: Afet ve Uydu Haberleşmesi](#10-ileri-seviye-afet-ve-uydu-haberleşmesi)
+* [11. Problem Çözme (Troubleshooting)](#11-problem-çözme-troubleshooting)
 
 ---
 
 ## 1. Amatör Telsizcilik Nedir?
-Amatör telsizcilik (HAM Radio), sadece cihaz üzerinden konuşmak değildir; elektromanyetik spektrumu anlamak, kendi haberleşme sistemini (anten, devre, yazılım) kurmak ve acil durumlarda (deprem vb.) kesintisiz iletişim sağlamaktır. 
+Amatör telsizcilik (HAM Radio), elektromanyetik spektrumu ticari olmayan amaçlarla kullanabilme yetisidir. Bir hobiden öte, teknik bir araştırma sahası ve toplumsal bir görevdir.
 
-*   **Teknik Disiplin:** Haberleşme teorisini ve elektroniği deneme-yanılma yoluyla öğrenmektir.
-*   **Sivil Görev:** Felaket anlarında telefon ve internet şebekeleri çöktüğünde toplumsal iletişimin can damarıdır.
-*   **Küresel Sosyalleşme:** Sinyallerinizle dünyanın öbür ucundaki bir amatörle (DX) teknik bilgi alışverişinde bulunmaktır.
+*   **HAM Spirit:** Amatörler her zaman birbirine yardım eder, kibardır ve gelişim odaklıdır.
+*   **Acil Durumlar:** Telefon hatları kesildiğinde (deprem, sel vb.) kesintisiz iletişim kanallarını amatörler kurar.
+*   **Teknik Merak:** Kendi antenini, kendi telsiz devresini tasarlamak bu hobinin özüdür.
 
 ---
 
 ## 2. Lisans Süreci ve Sınav Hazırlığı (KEGM)
-Türkiye'de yasal olarak telsiz mandalına basabilmek için **Kıyı Emniyeti Genel Müdürlüğü (KEGM)** tarafından düzenlenen sınavda başarılı olmanız zorunludur.
+Türkiye'de yasal operatör olmak için Kıyı Emniyeti sınavını geçmelisiniz.
 
-### Sınav Kategorileri (A/B/C)
-| Sınıf | Puan | Yetki Seviyesi |
-| :--- | :--- | :--- |
-| **A Sınıfı** | 75-100 | En geniş bant ve yüksek güç (kW seviyeleri) yetkisi. |
-| **B Sınıfı** | 60-74 | HF ve VHF/UHF bantlarında orta güç yetkisi. |
-| **C Sınıfı** | 40-59 | Başlangıç seviyesi: VHF/UHF kısıtlı güç (Genellikle SWL - Dinleyici odaklı). |
+### Belge Sınıfları Detayı
+| Sınıf | Baraj Puanı | Yetkiler | Önerilen Profil |
+| :---: | :---: | :--- | :--- |
+| **A Sınıfı** | 75+ | Tüm bantlar (HF/VHF/UHF), kW seviyesinde çıkış gücü. | Ciddi meraklılar ve teknik operatörler. |
+| **B Sınıfı** | 60-74 | VHF/UHF tam, HF kısıtlı. | Standart kullanıcılar ve yerel operatörler. |
+| **C Sınıfı** | 40-59 | VHF/UHF kısıtlı güç, SWL (Dinleyici) odaklı. | Yeni başlayanlar ve sadece dinlemek isteyenler. |
 
-*   **Sınav Başvurusu:** e-Devlet üzerinden KEGM modülü ile yapılır.
-*   **Müfredat:** İşletme, Teknik ve Mevzuat olmak üzere 3 ana başlıktan oluşur.
-*   **Çalışma:** Repo içindeki [Sınav Hazırlık Rehberi](docs/sinav-hazirlik/kegm-basvuru.md) dosyasını inceleyin.
+> [!TIP]
+> Sınava hazırlanırken [Soru Bankası Detaylarımıza](docs/sinav-hazirlik/soru-bankasi-detay.md) mutlaka göz atın.
 
 ---
 
 ## 3. Temel RF ve Elektronik Kavramları
-Haberleşmenin mantığını kavramak için şu temel yapı taşlarını anlamak gerekir:
+RF (Radyo Frekansı) dünyasında "Sihirli" üçlü: **Frekans - Dalga Boyu - Güç**.
 
-### Frekans Bantları
-- **VHF (144-146 MHz):** Yerel haberleşme, şehir içi röleler.
-- **UHF (430-440 MHz):** Kısa menzilli, bina içi ve engellere karşı dayanıklı.
-- **HF (3-30 MHz):** Kıtalararası haberleşme (İyonosfer yansıması).
+- **Dalga Boyu (λ):** Işık hızı / Frekans. (Örn: 145 MHz için dalga boyu 2 metredir.)
+- **Harmonikler:** Ana frekansın tam katlarında oluşan (istenmeyen) yayınlar. Düşük kaliteli telsizlerde büyük bir sorundur.
+- **Kazanç (Gain):** Bir antenin sinyali ne kadar "odakladığının" ölçüsüdür (dBi/dBd cinsinden).
 
-### Temel Formüller
-- **Ohm Kanunu:** $V = I \times R$ (Voltaj = Akım x Direnç)
-- **Güç:** $P = V \times I$ (Watt = Voltaj x Akım)
-- **Anten Boyu:** $L = 142.5 / f$ (Metre = 1/2 dalga boyu dipol için sabit / Frekans)
-
-### SWR (Standing Wave Ratio)
-Anten verimliliği için kritiktir. 1.0 ile 1.5 arası mükemmeldir. 2.0 üzerindeki değerler cihazın son çıkış katına zarar verebilir.
+### Kritik Formüller Tablosu
+| Kavram | Formül | Açıklama |
+| :--- | :---: | :--- |
+| **Ohm Kanunu** | $V = I \times R$ | Voltaj, Akım ve Direnç ilişkisi. |
+| **Güç (Watt)** | $P = V \times I$ | Cihazın güç tüketimi / çıkışı. |
+| **Anten Boyu** | $142.5 / f$ | 1/2 dalga dipol toplam tel boyu. |
 
 ---
 
-## 4. Donanım ve Sistem Seçimi
-Bir sistem mimarı bakış açısıyla ilk istasyon kurulumunuz:
+## 4. Türkiye Amatör Telsiz Bölgeleri
+Türkiye dokuz (1-9) ana bölgeye ayrılmıştır. Çağrı işaretindeki rakam bu bölgeyi temsil eder. (Örn: TA**2**ABC -> Ankara Bölgesi)
 
-### Telsiz Çeşitleri
-1.  **El Telsizleri (HT):** Baofeng (Başlangıç), Yaesu (Pro), Icom (Prestij).
-2.  **Mobil/Sabit Cihazlar:** Arabada veya evde kullanılan, daha yüksek güçlü cihazlar.
-3.  **HF Telsizler:** Kıtalararası haberleşme için kullanılan üniteler.
-
-### Anten ve Kablolama
-- **Dipol Antenler:** En basit ve etkili tel antenler.
-- **Yagi-Uda:** Yönlü, dar açılı ama çok uzak menzilli antenler.
-- **Kablolar:** RG-58 (Kısa mesafe), RG-213 (Düşük kayıplı, profesyonel).
-
----
-
-## 5. Operatörlük Etiği ve Q Kodları
-Havada bir düzen vardır ve bu düzen "Amatörlük Ruhu" (HAM Spirit) ile korunur.
-
-*   **Çağrı İşareti (Callsign):** Türkiye için **TA** (A Sınıfı), **TB** (B Sınıfı), **TC** (Özel Günler). Örn: TA2XYZ.
-*   **Q Kodları:** 
-    *   **QSL:** Anlaşıldı / Kartımı gönderdim.
-    *   **QSO:** Haberleşme / Görüşme.
-    *   **QRZ:** Kim çağırıyor?
-    *   **QTH:** Bulunduğum yer (Konum).
-*   **Fonetik Alfabe:** A=Alpha, B=Bravo, C=Charlie... (Zor koşullarda harfleme için).
+```text
+       __________________________________________________
+      /  TA1 (İst-Avr, Edirne)      | TA2 (İst-And, Ankara) \
+     /                              |                        \
+    / TA3 (İzmir, Balıkesir)        | TA4 (Antalya, Isparta)  \
+   /                                |                          \
+  / TA9 (Doğu Anadolu)              | TA8 (GDA, Gaziantep)      \
+ /__________________________________|____________________________\
+    TA5 (Adana, Mersin) | TA6 (Orta-Karadeniz) | TA7 (D.Kdz)
+```
 
 ---
 
-## 6. Dijital Modlar ve Yazılım Tabanlı Radyo (SDR)
-Geleneksel telsizciliğin modern yazılım dünyası ile buluştuğu nokta:
+## 5. Donanım ve Sistem Seçimi
+İlk telsiziniz bir "Baofeng" mi olmalı yoksa bir "Yaesu" mu?
 
-- **SDR (Software Defined Radio):** Bir RTL-SDR dongle ile spektrumu bilgisayar üzerinden görselleştirip dinlemek.
-- **Dijital Ses (Digital Voice):** DMR, D-Star ve C4FM protokolleri ile kristal netliğinde uzun mesafe ses iletimi.
-- **FT8 / FT4:** Zayıf sinyal modları. Bilgisayar yardımıyla sadece sinyal-gürültü oranına odaklanarak dünyanın öbür ucuyla metinleşme.
-- **Siber Güvenlik:** RF sinyallerinin kriptolanması (amatör telsizde yasaktır ancak deneysel amaçlı teknikler mevcuttur) ve protokol analizi.
-
----
-
-## 7. İşletme Rehberleri: QSO ve Sayısal Dünyalar
-Havada nasıl konuşulur? Dijital sistemler nasıl kurulur?
-
-- **QSO Prosedürü:** İlk genel çağrınızdan (CQ) görüşmeyi sonlandırmaya kadar adım adım rehber. ([Detaylar için tıklayın](docs/isletme/qso-proseduru.md))
-- **Sayısal Modlar:** DMR, C4FM ve EchoLink dünyasına giriş yapın. ([Detaylar için tıklayın](docs/isletme/sayisal-modlar.md))
-- **Sinyal Raporu (RST):** Bir istasyona nasıl rapor vereceğinizi öğrenin.
+*   **Alıcı Hassasiyeti (Sensitivity):** Telsiziniz zayıf sinyalleri ne kadar "duyabiliyor"?
+*   **Seçicilik (Selectivity):** Yan yana iki frekanstaki sinyalleri birbirinden ne kadar ayırabiliyor?
+*   **Filtreler:** Dijital (DSP) filtreler, gürültüyü (noise) temizlemede kritik öneme sahiptir.
 
 ---
 
-## 8. İleri Seviye: Afet ve Uydu Haberleşmesi
-Amatör telsizcilik sadece bir hobi değil, aynı zamanda hayati bir yetenektir.
+## 6. Operatörlük Etiği ve Q Kodları
+Haberleşmede hız ve kısalık için **Q Kodları** kullanılır.
 
-- **Afet Haberleşmesi:** Şebeke çöktüğünde "Go-Kit" çantanızla sahaya inip iletişimi nasıl koordine edeceğinizi öğrenin. ([Detaylar için tıklayın](docs/teknik/afet-haberlesmesi.md))
-- **Uydu Takibi:** Elinizdeki basit bir el telsizi ve Yagi antenle ISS (Uluslararası Uzay İstasyonu) üzerinden dünyanın öbür ucuyla görüşün. ([Detaylar için tıklayın](docs/teknik/uydu-haberlesmesi.md))
-- **Soru Bankası:** Sınava hazırlananlar için en sık çıkan soruların detaylı çözümleri. ([Detaylar için tıklayın](docs/sinav-hazirlik/soru-bankasi-detay.md))
+| Kod | Soru Anlamı | Cevap/Bilgi Anlamı |
+| :---: | :--- | :--- |
+| **QSL** | Anlaşıldı mı? | Anlaşıldı / Kartımı gönderdim. |
+| **QTH** | Konumunuz nedir? | Konumum [YER]. |
+| **QSY** | Frekans değişelim mi? | Frekans değişiyorum. |
+| **QRZ** | Beni kim çağırıyor? | Sizi [ÇAĞRI İŞARETİ] çağırıyor. |
+| **QSO** | Görüşme yapabilir miyiz? | Görüşme / Haberleşme başladı. |
+| **QSB** | Sinyalim sönümleniyor mu? | Sinyalinizde fading (sönümlenme) var. |
 
 ---
 
-## 9. Katkıda Bulunma
-Bu rehber topluluğun katkılarıyla büyümektedir. Eğer:
-- Yeni bir anten projeniz varsa,
-- Sınav için hazırladığınız özel notlar varsa,
-- Teknik bir hatayı düzeltmek istiyorsanız;
+## 7. Uluslararası Fonetik Alfabe Tablosu
+Zorlu koşullarda harfleme için mutlaka bu standart kullanılmalı:
 
-Lütfen [Katkı Rehberi](.github/CONTRIBUTING.md) belgesini inceleyin ve bir **Pull Request** gönderin.
+| Harf | Fonetik | Harf | Fonetik |
+| :---: | :--- | :---: | :--- |
+| **A** | Alpha | **N** | November |
+| **B** | Bravo | **O** | Oscar |
+| **C** | Charlie | **P** | Papa |
+| **D** | Delta | **Q** | Quebec |
+| **E** | Echo | **R** | Romeo |
+| **F** | Foxtrot | **S** | Sierra |
+| **G** | Golf | **T** | Tango |
+| **H** | Hotel | **U** | Uniform |
+| **I** | India | **V** | Victor |
+| **J** | Juliett | **W** | Whiskey |
+| **K** | Kilo | **X** | X-ray |
+| **L** | Lima | **Y** | Yankee |
+| **M** | Mike | **Z** | Zulu |
+
+---
+
+## 8. İşletme Rehberleri: QSO ve Sayısal Dünyalar
+- **QSO Prosedürü:** Doğru çağrı yapma, sinyal raporu verme ve kapanış usulleri. ([Detaylar](docs/isletme/qso-proseduru.md))
+- **DMR / Sayısal:** TalkGroup (TG), Slot ve Color Code kavramları. ([Detaylar](docs/isletme/sayisal-modlar.md))
+
+---
+
+## 9. Telsizcilik Terimleri Sözlüğü
+- **Squelch (Susturma):** Arka plan gürültüsünü kesen eşik ayarı.
+- **Offset (Vardiya):** Röle giriş ve çıkış frekansları arasındaki fark. (VHF'de -0.600 MHz)
+- **Duplex:** Aynı anda dinleme ve gönderme yapabilme. (Röleler duplex çalışır.)
+- **Simplex:** Tek bir frekans üzerinden doğrudan cihazdan cihaza görüşme.
+- **RPT (Repeater):** Sinyali alıp yükselterek tekrar yayınlayan röle cihazı.
+
+---
+
+## 10. İleri Seviye: Afet ve Uydu Haberleşmesi
+- **Güneş Döngüsü (Solar Cycle):** 11 yıllık periyotlar halinde güneş lekelerinin artması, HF bantlarını (özellikle 10m ve 20m) tüm dünyaya açar.
+- **Afet Haberleşmesi:** Acil Durum Çantası (Go-Kit) ve Net Disiplini. ([Detaylar](docs/teknik/afet-haberlesmesi.md))
+- **Uydu Takibi:** Alçak yörünge (LEO) amatör uyduları üzerinden haberleşme. ([Detaylar](docs/teknik/uydu-haberlesmesi.md))
+
+---
+
+## 11. Problem Çözme (Troubleshooting)
+
+| Sorun | Olası Neden | Çözüm |
+| :--- | :--- | :--- |
+| **Ses gitmiyor** | Ton (CTCSS) yanlış veya kapalı. | Rölenin gerektirdiği tonu ayarlayın (Örn: 88.5). |
+| **Karşı taraf uzak** | Anten boyu (SWR) uyumsuz. | Anten boyunu SWR ile ölçerek ayarlayın. |
+| **Cihaz ısınıyor** | Yüksek güçte uzun süre mandal. | Çıkış gücünü (Power) düşürün (QRP deneyin). |
+| **Ses "cıyak" geliyor** | Modülasyon uyumsuz (SSB/FM). | Modunuzu kontrol edin (FM için standart LS/HI). |
+
+---
+
+## 🤝 Katkıda Bulunma
+Bu rehber topluluğun katkılarıyla büyümektedir. Lütfen bir **Pull Request** gönderin veya bir **Issue** açın.
 
 ---
 
@@ -151,13 +182,10 @@ Lütfen [Katkı Rehberi](.github/CONTRIBUTING.md) belgesini inceleyin ve bir **P
 
 ---
 
-### Nasıl Kullanılır? (Geliştirici Notu)
-Bu içeriği direkt olarak klonlayabilir veya kendi deponuzda şu komutlarla başlatabilirsiniz:
-
+### Hızlı Kurulum ve Kullanım
 ```bash
 git clone https://github.com/arch-yunus/Amator-Telsiz-Rehberi.git
 cd Amator-Telsiz-Rehberi
 python scripts/exam_simulator.py  # Sınav simülatörünü çalıştır
-python scripts/q_kod_egitici.py   # Q kodlarını ve fonetik alfabeyi öğren
-python scripts/rst_rapor_uretici.py # Sinyal raporu vermeyi pratik et
+python scripts/q_kod_egitici.py   # Eğitim araçlarını başlat
 ```
