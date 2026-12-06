@@ -274,3 +274,7 @@ python scripts/toroid_hesaplayici.py  # Toroid sarım sayısını hesapla (Yeni!
 python scripts/grid_hesaplayici.py    # Konumunuzu Grid locator'a dönüştür
 python scripts/mors_egitici.py        # Mors ritimlerini öğren
 ```
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
